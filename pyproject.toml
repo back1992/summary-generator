@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "summary-generator"
+version = "1.0.0"
+description = "Extract section summaries and key points from PDF documents"
+requires-python = ">=3.10"
+dependencies = [
+    "PyMuPDF>=1.23.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["summary_generator*"]
